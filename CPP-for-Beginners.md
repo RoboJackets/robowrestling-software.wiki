@@ -6,3 +6,8 @@ This is page is meant for people who have very limited experience programming in
 
 
 if you'd rather have a more structured approach to CPP then [Codecademy](https://www.codecademy.com/catalog/language/c-plus-plus) is a good resource. It can be slow however. 
+
+
+## Exercises 
+
+* (Exercise 1.1)[https://docs.google.com/document/d/12hEjdIyv09BrwEjvD50UpZSyRJisBBv58MaQ92qqmKM/edit?usp=sharing]
