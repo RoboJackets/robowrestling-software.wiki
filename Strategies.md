@@ -6,7 +6,7 @@
 - like slammy whammy, but when were going to hit the robot we go in an arc to T-bone them instead 
 
 # Slammy Whammy But Nothing Personal Kiddo 
-- like slammy whammy, but when were going to hit we going we hit them from behind. 
+- like slammy whammy, but when are going to hit we hit them from behind. 
 
 # Matador 
 - On match start, turn 90 degrees and backup
