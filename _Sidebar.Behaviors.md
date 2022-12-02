@@ -1,1 +1,1 @@
-[Base Behaviors][BaseBehaviors]
+[Base Behaviors][basebehaviors]
